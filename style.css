@@ -36,11 +36,11 @@ nav {
     gap: 1rem;
 }
 .nav-links li a {
-    color: #fff;
+    color: #20aae0;
     transition: color 0.3s;
 }
 .nav-links li a:hover {
-    color: #20aae0;
+    color: #e7ecee;
 }
 
 /* HERO */
@@ -50,7 +50,8 @@ nav {
     align-items: center;
     text-align: center;
     padding: 4rem 1rem;
-    background: #f0f0f0;
+    background: #444343;
+    color: #fff;
 }
 #accueil h1 {
     font-size: 2.5rem;
@@ -69,7 +70,7 @@ nav {
     transition: background 0.3s;
 }
 .btn:hover {
-    background: #20aae0;
+    background: #0d0d0e;
 }
 .hero-image img {
     width: 200px;
@@ -115,9 +116,9 @@ nav {
     margin-top: 2rem;
 }
 .project-card {
-    background: #fff;
+    background: #20aae0;
     padding: 1rem;
-    border-radius: 10px;
+    border-radius: 5px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     transition: transform 0.3s;
 }
@@ -125,7 +126,7 @@ nav {
     transform: translateY(-5px);
 }
 .project-card img {
-    width: 100%;
+    width: 50%;
     border-radius: 10px;
 }
 .btn-small {
@@ -138,7 +139,7 @@ nav {
     transition: background 0.3s;
 }
 .btn-small:hover {
-    background: #20aae0;
+    background: #0d0d0e;
 }
 
 /* CONTACT */
@@ -170,16 +171,16 @@ textarea {
 }
 .social-links i {
     font-size: 1.8rem;
-    color: #20aae0;
+    color: #141414;
     transition: color 0.3s;
 }
 .social-links i:hover {
-    color: #20aae0;
+    color: #0c0c0c;
 }
 
 /* FOOTER */
 footer {
-    background: #222;
+    background: #20aae0;
     color: #fff;
     text-align: center;
     padding: 1rem;
